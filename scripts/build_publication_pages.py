@@ -255,7 +255,10 @@ def make_page(item, related):
     return filename
 
 
-visible_items = [item for item in items if item.get('id') != 'these-2026']
+visible_items = [
+    item for item in items
+    if item.get('id') != 'these-2026' and not item.get('record_url')
+]
 page_names = {item['id']: f"{item['id']}-{slugify(item['title'])}.html" for item in visible_items}
 for item in visible_items:
     related = [

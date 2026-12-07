@@ -108,6 +108,27 @@
     "pages": "77-94"
   },
   {
+    "id": "codirection-universite-resistante",
+    "title": "L’université résistante. Strasbourg, 1930–1945",
+    "year": 2024,
+    "kind": "Codirection de numéro",
+    "status": "paru",
+    "citation": "Édouard Mehl, Raphaël Authier et Romain Peter (dir.), L’université résistante. Strasbourg, 1930–1945, Les Cahiers philosophiques de Strasbourg, n° 56, Presses universitaires de Strasbourg, 2024.",
+    "editors": "Mehl, Édouard and Authier, Raphaël and Peter, Romain",
+    "doi": "10.4000/12tqt",
+    "italics": [
+      "L’université résistante. Strasbourg, 1930–1945",
+      "Les Cahiers philosophiques de Strasbourg"
+    ],
+    "record_url": "https://pus.unistra.fr/ouvrage/les-cahiers-philosophiques-de-strasbourg-n56-2024/",
+    "documents": [
+      {
+        "label": "Voir le numéro",
+        "url": "https://journals.openedition.org/cps/7988"
+      }
+    ]
+  },
+  {
     "id": "publication-05",
     "title": "Cavaillès et la “logique de la résistance”",
     "venue": "Cahiers philosophiques de Strasbourg, no 56, 2024 DOI : 10.4000/12tqx.",

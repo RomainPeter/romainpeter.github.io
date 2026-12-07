@@ -49,7 +49,9 @@ def render_item(item):
         raise ValueError(f"Titre absent de la notice : {item['id']}")
     title_end = title_start + len(title)
     before, title_text, after = citation[:title_start], citation[title_start:title_end], citation[title_end:]
-    if item.get('id') == 'these-2026':
+    if item.get('record_url'):
+        url = item['record_url']
+    elif item.get('id') == 'these-2026':
         url = item.get('url') or 'these.html'
     elif item.get('id') in publication_ids:
         normalized = unicodedata.normalize('NFKD', title).encode('ascii', 'ignore').decode('ascii').lower()
@@ -101,7 +103,8 @@ def bib(value):
 
 records = []
 for item in items:
-    fields = {'author':'Peter, Romain','title':item['title'],'note':item['citation']}
+    credit = {'editor': item['editors']} if item.get('editors') else {'author': 'Peter, Romain'}
+    fields = {**credit, 'title': item['title'], 'note': item['citation']}
     if item.get('year'):
         fields['year'] = str(item['year'])
     if item.get('doi'):

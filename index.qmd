@@ -25,10 +25,6 @@ Thèse soutenue le 26 novembre 2026 à l’Université de Strasbourg, sous la di
 
 ## Publications
 
-### Codirection de numéro
-
-Édouard Mehl, Raphaël Authier et Romain Peter (dir.), [*L’université résistante. Strasbourg, 1930–1945*](https://pus.unistra.fr/ouvrage/les-cahiers-philosophiques-de-strasbourg-n56-2024/), *Les Cahiers philosophiques de Strasbourg*, n° 56, Presses universitaires de Strasbourg, 2024. [Voir le numéro](https://journals.openedition.org/cps/7988)
-
 {{< include _catalogue.qmd >}}
 
 ## Communications et autres écrits
