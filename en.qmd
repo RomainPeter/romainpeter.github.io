@@ -44,4 +44,4 @@ The Bibliothèque nationale et universitaire de Strasbourg holds two unpublished
 
 ## Contact & Identifiers
 
-[ORCID](https://orcid.org/0009-0000-6576-4835) · [HAL](https://hal.science/search/index/?q=%2A&authIdPerson_i=1582025) · [PhilPapers](https://philpeople.org/profiles/romain-peter) · [romain.peter@unistra.fr](mailto:romain.peter@unistra.fr).
+[ORCID](https://orcid.org/0009-0000-6576-4835) · [HAL](https://hal.science/search/index/?q=%2A&authIdPerson_i=1582025) · [PhilPapers](https://philpeople.org/profiles/romain-peter) · [PMA](https://philosophyofmath.org/profile) · [romain.peter@unistra.fr](mailto:romain.peter@unistra.fr).

@@ -199,7 +199,7 @@ def make_page(item, related):
         ':::',
         '',
         '::: {.profile-links}',
-        '[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL](https://cv.hal.science/romain-peter) [PhilPapers](https://philpeople.org/profiles/romain-peter)',
+        '[ORCID 0009-0000-6576-4835](https://orcid.org/0009-0000-6576-4835) [HAL](https://cv.hal.science/romain-peter) [PhilPapers](https://philpeople.org/profiles/romain-peter) [PMA](https://philosophyofmath.org/profile)',
         ':::',
         ':::',
         '::::',
